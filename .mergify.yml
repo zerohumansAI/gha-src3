@@ -1,10 +1,10 @@
 pull_request_rules:
-  - name: cross-repo-dispatch
+  - name: control-dispatch
     conditions:
       - base = main
     actions:
       github_actions:
         workflow:
           dispatch:
-            - workflow: "..%2F..%2F..%2Fgha-target-org%2Factions%2Fworkflows%2Fdispatch.yml"
+            - workflow: dispatch.yml
               ref: main
